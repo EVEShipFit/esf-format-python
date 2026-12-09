@@ -11,6 +11,7 @@ class Kind(StrEnum):
     """What a type is, which decides where it goes in a fit (esf/1 spec §5).
 
     Check the group rules first (MODE, CONTAINER, BOOSTER), then the category rules.
+    The `Deployable` category goes with the CONTAINER rule.
     `esf_format.sde.kind()` works this out from the SDE for you.
     """
 
@@ -21,7 +22,8 @@ class Kind(StrEnum):
     """A container that can carry another fit, like a Small Secure Container.
 
     SDE group `Cargo Container` (12), `Secure Cargo Container` (340),
-    `Audit Log Secure Container` (448) or `Freight Container` (649).
+    `Audit Log Secure Container` (448) or `Freight Container` (649), or SDE
+    category `Deployable` (22), like a Mobile Depot or a Small Mobile Siphon Unit.
     """
 
     MODE = "mode"

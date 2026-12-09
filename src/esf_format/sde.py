@@ -26,6 +26,7 @@ _CATEGORY_MODULES = (7, 66)
 _GROUP_BOOSTER = 303
 _GROUP_SHIP_MODIFIERS = 1306
 _GROUP_CONTAINERS = (12, 340, 448, 649)
+_CATEGORY_DEPLOYABLE = 22
 
 _EFFECT_ONLINE = 16
 _EFFECT_CATEGORIES_RUNNING = (1, 2)
@@ -45,7 +46,7 @@ def kind(category_id: int, group_id: int, effect_ids: Iterable[int], /) -> Kind:
     """
     if group_id == _GROUP_SHIP_MODIFIERS:
         return Kind.MODE
-    if group_id in _GROUP_CONTAINERS:
+    if group_id in _GROUP_CONTAINERS or category_id == _CATEGORY_DEPLOYABLE:
         return Kind.CONTAINER
     if group_id == _GROUP_BOOSTER:
         return Kind.BOOSTER

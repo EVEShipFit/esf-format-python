@@ -133,7 +133,9 @@ Entry(type_id, location=esi.location(flag) or Location.CARGO, slot=esi.slot(flag
 A flag that is not inside a ship, like `Hangar`, gives None; the example puts
 those items in the cargo hold.
 
-Only a ship, structure or container can be a fit's hull. Check
+Only a ship, structure or container can be a fit's hull. A container is a type in
+the Cargo Container (12), Secure Cargo Container (340), Audit Log Secure Container
+(448) or Freight Container (649) group, or in the Deployable category (22). Check
 `(t := catalog.type_by_id(type_id)) is not None and t.kind.can_be_hull` before
 you use a type as one.
 
