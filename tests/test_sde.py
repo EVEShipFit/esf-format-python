@@ -17,6 +17,7 @@ class Named(NamedTuple):
         pytest.param(6, 25, [5779], Kind.HULL, id="Rifter"),
         pytest.param(65, 1657, [6565], Kind.HULL, id="Astrahus"),
         pytest.param(2, 340, [649], Kind.CONTAINER, id="Small Secure Container"),
+        pytest.param(22, 1247, [], Kind.CONTAINER, id="Small Mobile Siphon Unit"),
         pytest.param(7, 1306, [6010], Kind.MODE, id="Hecate Sharpshooter Mode"),
         pytest.param(32, 954, [896], Kind.SUB, id="Tengu Defensive - Covert Reconfiguration"),
         pytest.param(7, 55, [16, 12, 34], Kind.HIGH, id="200mm AutoCannon II"),
